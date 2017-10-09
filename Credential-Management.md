@@ -78,7 +78,7 @@ Verb returns ID of the newly created Orion.Credential instance.
 
 Example:
 ```powershell
-# create SNMP credentials with name=custom, community=RO_permanent
+# create WHMI credentials guest/guest with name=custom
 # credentialId can be used in discovery plugin configuration
-$credentialId = Invoke-SwisVerb $swis Orion.Credential CreateSNMPCredentials @( "custom",  "RO_permanent" )
+$credentialId = Invoke-SwisVerb $swis Orion.Credential CreateUsernamePasswordCredentials @( "custom",  "guest", "guest: )
 ```
