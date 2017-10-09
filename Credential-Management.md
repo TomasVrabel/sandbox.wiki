@@ -2,7 +2,7 @@ Various Orion processes ([[discovery]], polling) work with credentials that are 
 
 ## Verbs
 
-The Orion.Credentrials entity provides following verbs to create Orion credentials. Parameters are listed in C# syntax.
+The Orion.Credential entity provides following verbs to create Orion credentials. Parameters are listed in C# syntax.
 
 ### Create SNMPv1, v2 and v2c credentials
 
@@ -80,5 +80,5 @@ Example:
 ```powershell
 # create WHMI credentials guest/guest with name=custom
 # credentialId can be used in discovery plugin configuration
-$credentialId = Invoke-SwisVerb $swis Orion.Credential CreateUsernamePasswordCredentials @( "custom",  "guest", "guest: )
+$credentialId = Invoke-SwisVerb $swis Orion.Credential CreateUsernamePasswordCredentials @( "custom",  "guest", "guest" )
 ```
