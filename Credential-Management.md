@@ -1,4 +1,4 @@
-Various Orion processes ([[discovery]], polling) work with credentials that are stored in Orion. Since Orion Platform 2017.3 (NPM 12.2.) it's possible to create credentials using Orion SDK verbs.
+Various Orion processes ([[discovery]], polling) work with credentials that are stored in Orion. This page describe how to manage credentials using Orion SDK. 
 
 ## Verbs
 
