@@ -19,14 +19,14 @@ Parameters:
 
 Verb returns ID of the newly created Orion.Credential instance.
 
+_Supported since: Orion Platform 2017.3 (NPM 12.2)_
+
 Example:
 ```powershell
 # create SNMP credentials with name=custom, community=RO_permanent
 # credentialId can be used in discovery plugin configuration
 $credentialId = Invoke-SwisVerb $swis Orion.Credential CreateSNMPCredentials @( "custom",  "RO_permanent" )
 ```
-
-_Supported since: Orion Platform 2017.3 (NPM 12.2)_
 
 ### Create SNMP v3 credentials
 
@@ -82,4 +82,3 @@ Example:
 # credentialId can be used in discovery plugin configuration
 $credentialId = Invoke-SwisVerb $swis Orion.Credential CreateSNMPCredentials @( "custom",  "RO_permanent" )
 ```
-_Supported since: Orion Platform 2017.3 (NPM 12.2)_
