@@ -17,7 +17,7 @@ Parameters:
 * `community` - community string, required
 * `owner` - credential owner, optional
 
-Verb returns ID of the newly created Orion.Credential instance.
+Verb returns ID of the newly created Orion.Credential instance. Credential name must be unique for given credential type, exception is thrown otherwise.
 
 _Supported since: Orion Platform 2017.3 (NPM 12.2)_
 
@@ -52,13 +52,13 @@ Parameters:
 * `privacyKeyIsPassword` - is privacy key password (True, False), required
 * `owner` - credential owner, default value = Orion, optional
 
-Verb returns ID of the newly created Orion.Credential instance.
+Verb returns ID of the newly created Orion.Credential instance. Credential name must be unique for given credential type, exception is thrown otherwise.
 
 _Supported since: Orion Platform 2017.3 (NPM 12.2)_
 
 ### Create UserPassword (WMI) credentials
 
-These credentials are applicable for WMI discovery/polling and application monitors.
+These credentials are applicable for WMI discovery/polling and application monitors. Credential name must be unique for given credential type, exception is thrown otherwise.
 
 ```csharp
 public long CreateUsernamePasswordCredentials(
@@ -74,7 +74,7 @@ Parameters:
 * `password` - credential password, required
 * `owner` - credential owner, default value = Orion, optional
 
-Verb returns ID of the newly created Orion.Credential instance.
+Verb returns ID of the newly created Orion.Credential instance. Credential name must be unique for given credential type, exception is thrown otherwise.
 
 Example:
 ```powershell
