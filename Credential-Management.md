@@ -14,11 +14,12 @@ public long CreateSNMPCredentials(
 	string community,
 	string owner = "Orion")
 ```
+Parameters:
+* `name` - credentials name, required
+* `community` - community string, required
+* `owner` - credential owner, optional
 
-<param ref="name">Required. Credentials name.</param>
-<param ref="community">Required. Community string</param>
-<param ref="owner">Optional. Credential owner. Default value = Orion</param>
-<returns>ID of the newly created Orion.Credential instance.</returns>
+Verb returns ID of the newly created Orion.Credential instance.
 
 _Supported since: NPM 12.2_
 
@@ -34,17 +35,19 @@ public long CreateSNMPv3Credentials(
 	string owner = "Orion")
 ```
 
-<param ref="name">Required. Credentials name.</param>
-<param ref="username">Required. Username.</param>
-<param ref="context">Required. Context.</param>
-<param ref="authenticationMethod">Required. Authentication method (None, MD5, SHA1).</param>
-<param ref="authenticationPassword">Required. Authentication password. Value can be empty.</param>
-<param ref="authenticationKeyIsPassword">Required. Is authentication key password (True, False).</param>
-<param ref="privacyMethod">Required. Privacy method (None, DES56, AES128, AES192, AES256).</param>
-<param ref="privacyPassword">Required. Privacy password. Value can be empty.</param>
-<param ref="privacyKeyIsPassword">Required. Is privacy key password (True, False).</param>
-<param ref="owner">Optional. Credential owner. Default value = Orion</param>
-<returns>ID of the newly created Orion.Credential instance.</returns>
+Parameters:
+* `name` - credentials name, required
+* `username` - username, required
+* `context` - context, required
+* `authenticationMethod` - authentication method (None, MD5, SHA1), required
+* `authenticationPassword` - authentication password, value can be empty for, required
+* `authenticationKeyIsPassword` - is authentication key password (True, False), required
+* `privacyMethod` - privacy method (None, DES56, AES128, AES192, AES256), required
+* `privacyPassword` - is privacy key password (True, False), required
+* `privacyKeyIsPassword` - is privacy key password (True, False), required
+* `owner` - credential owner, default value = Orion, optional
+
+Verb returns ID of the newly created Orion.Credential instance.
 
 _Supported since: NPM 12.2_
 
@@ -60,10 +63,12 @@ public long CreateUsernamePasswordCredentials(
 	string owner = "Orion")
 ```
 
-<param ref="name">Required. Credentials name.</param>
-<param ref="username">Required. Credential username</param>
-<param ref="password">Required. Credential password.</param>
-<param ref="owner">Optional. Credential owner. Default value = Orion</param>
-<returns>ID of the newly created Orion.Credential instance.</returns>
+Parameters:
+* `name` - credentials name, required
+* `username` - credential username, required
+* `password` - credential password, required
+* `owner` - credential owner, default value = Orion, optional
+
+Verb returns ID of the newly created Orion.Credential instance.
 
 _Supported since: NPM 12.2_
